@@ -10,7 +10,7 @@ import { Slider } from "@/components/ui/slider";
 import { Download, X } from "lucide-react";
 import Image from "next/image";
 import { formatBytes } from "@/lib/utils";
-import { useToast } from "@/components/ui/use-toast";
+import { useToast } from "@/hooks/use-toast";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 
 type Preset = {
