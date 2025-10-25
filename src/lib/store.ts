@@ -18,11 +18,17 @@ export interface PanResizerState {
     setQuality: (quality: number) => void;
 }
 
+export interface PdfToImageState {
+  quality: number;
+  setQuality: (quality: number) => void;
+}
+
 interface UserPreferencesState {
   lastUsedTool: string | null;
   setLastUsedTool: (tool: string) => void;
   imageResizer: ImageResizerState;
   panResizer: PanResizerState;
+  pdfToImage: PdfToImageState;
 }
 
 export const useUserPreferences = create<UserPreferencesState>()(
@@ -51,6 +57,10 @@ export const useUserPreferences = create<UserPreferencesState>()(
       panResizer: {
         quality: 90,
         setQuality: (quality) => set(state => ({ panResizer: { ...state.panResizer, quality }})),
+      },
+      pdfToImage: {
+        quality: 95,
+        setQuality: (quality) => set(state => ({ pdfToImage: { ...state.pdfToImage, quality }})),
       }
     }),
     {

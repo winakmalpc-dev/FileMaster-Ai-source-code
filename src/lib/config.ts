@@ -1,4 +1,4 @@
-import { Image, Scan, FileText, Sparkles } from "lucide-react";
+import { Image, Scan, FileText, Sparkles, Files } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
 export type Tool = {
@@ -26,6 +26,12 @@ export const toolConfig: Tool[] = [
     description: "Reduce the file size of your PDF documents locally.",
     href: "/pdf-compressor",
     icon: FileText,
+  },
+  {
+    title: "PDF to Image",
+    description: "Convert each page of a PDF into a high-quality image.",
+    href: "/pdf-to-image",
+    icon: Files,
   },
   {
     title: "File Optimizer",

@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@/components/ui/card';
-import { ArrowRight, Image as ImageIcon, Scan, FileText, Sparkles } from 'lucide-react';
+import { ArrowRight, Image as ImageIcon, Scan, FileText, Sparkles, Files } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 
@@ -22,6 +22,12 @@ const tools = [
     description: 'Reduce the file size of your PDF documents locally.',
     href: '/pdf-compressor',
     icon: <FileText className="mb-4 h-12 w-12 text-accent" />,
+  },
+    {
+    title: 'PDF to Image',
+    description: 'Convert each page of a PDF into a high-quality image.',
+    href: '/pdf-to-image',
+    icon: <Files className="mb-4 h-12 w-12 text-accent" />,
   },
   {
     title: 'File Optimizer',
@@ -53,7 +59,7 @@ export default function Home() {
       </section>
 
       <section className="mt-20">
-        <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
           {tools.map((tool) => (
             <Link href={tool.href} key={tool.title} className="group block">
               <Card className="h-full transform transition-all duration-300 ease-in-out group-hover:-translate-y-2 group-hover:shadow-xl">
